@@ -6,8 +6,8 @@
 // @author       Pan Zongqi
 // @match        https://syntaxprinting.com.cn/syntax/call/*
 // @grant        none
-// @updateURL    
-// @downloadURL  
+// @updateURL    https://raw.githubusercontent.com/Syntax-Pan/CRM-Call-Layout-Helper/refs/heads/main/CRM-Call-Layout-Helper_1.0.js
+// @downloadURL  https://raw.githubusercontent.com/Syntax-Pan/CRM-Call-Layout-Helper/refs/heads/main/CRM-Call-Layout-Helper_1.0.js
 // @run-at       document-idle
 // ==/UserScript==
 
